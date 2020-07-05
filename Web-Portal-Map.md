@@ -1,4 +1,4 @@
-# Intent: 
+### Intent: 
 This part of the wiki will outline the web portal framework and general use cases for development. In each of the following sections, a framework map of the possible areas for the portal have been provided. 
 
 ### Main Structure:
