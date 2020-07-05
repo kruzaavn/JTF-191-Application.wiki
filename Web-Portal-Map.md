@@ -88,7 +88,7 @@ This will likely be the landing page after login.
 
 ### Other thoughts / Updates for later:
 
-Server deployment area for members - logic to spin up one of n number of cloud instances with a miz file for a 2-4 hour flight block for group sizes of up to 16 aircraft. Should include the ability to:
+Server deployment area for members - logic to spin up one of n number of cloud instances of DCS dedicated server with a miz file for a 2-4 hour flight block for group sizes of up to 16 aircraft. Should include the ability to:
 * Choose a predefined or upload a mission via the web frame
 * Get a default password  or change the password for each session
 * Choose if the mission should start immediately or pause until players join
