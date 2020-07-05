@@ -82,3 +82,13 @@ This will likely be the landing page after login.
 ### Download and Forum Area Structure:
 
 ![](https://github.com/kruzaavn/JTF-191-Application/blob/master/Docs/191%20Portal%20Maps/191%20Downloads.jpeg?raw=true)
+
+
+### Other thoughts / Updates for later:
+
+Server deployment area for members - logic to spin up one of n number of cloud instances with a miz file for a 2-4 hour flight block for group sizes of up to 16 aircraft. Should include the ability to:
+* Choose a predefined or upload a mission via the web frame
+* Get a default password  or change the password for each session
+* Choose if the mission should start immediately or pause until players join
+* Include SRS and Tacview for users to get radios and create their own tacviews of the flight
+* Automatically get assigned a DCS login for deployment as a public server with a password
