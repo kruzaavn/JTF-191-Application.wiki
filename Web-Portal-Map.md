@@ -50,7 +50,9 @@ This initial experience would include the following sections -
 * Downloads
 * Forum (Optional)
 
-Each area may have rights or roles assigned to restrict functionality. As seen in the graphic above, and in other sections below, users would automatically be granted privileges to see base functions and their profile information. In the graphic, that role is noted as (R0)
+Once recruits complete their initial pilot training (Graduation 1), they would get access to the Cruise folder to be able to start participating in cruise missions.
+
+Each area may have rights or roles assigned to restrict functionality. As seen in the graphic above, and in other sections below, users would automatically be granted privileges to see base functions and their profile information. In the graphic, the 'self' role is noted as (R0).
 
 ### User Area Structure:
 
