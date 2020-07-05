@@ -13,7 +13,7 @@ The main structure of the portal should have a public facing brochure website, a
 
 **About us:** Page with who we are, history, and our values. This should cover the why we are here and why we have chosen to organize ourselves the way we have...
 
-**JTF Doctrine (Optional):** This could be links to the public portions of what we expect - code of conduct, leadership, commitment... This could be melded into the previous pages - calling out separately for discussion on implementation.
+**JTF Doctrine (Optional):** This could be links to the public portions of what we expect - code of conduct, leadership, commitment... This could be melded into the previous pages - calling out separately for discussion on implementation. This could be restricted to recruits who have submitted an application.
 
 **Recruit Login:** Area for recruits who have not started with us to review their application, get info on the status of their approval, and schedule the initial interview. Recruits can provide initial profile information and be provided the agreements (code of conduct, commitment, equipment and DCS module acceptance, etc.). This page would also include a request interview link or area that would allow for the initial interview. Completion here would link a recruiter to a recruit prior to acceptance to move the process forward.
 
@@ -25,6 +25,32 @@ The main structure of the portal should have a public facing brochure website, a
 
 ![](https://github.com/kruzaavn/JTF-191-Application/blob/master/Docs/191%20Portal%20Maps/191%20Login%20Main.jpeg?raw=true)
 
+The inside portal experience would follow the framework outlined in the map above. Each of these sections will be detailed further down.
+
+**User:** This is the area where users have access to the profile and records. This area would be restricted to each user only.
+
+**Cruise:** Area that would be setup to manage and review cruise / mission info.
+
+**Training:** Area for recruits to start their training journey, and would also include IP areas for training management.
+
+**Admin:** Primary site and system administration area.
+
+**JTF Boards:** This area will likely be the landing page for the member login area and can include stats of all kinds as a starter.
+
+**Downloads:** Area to receive updates on liveries, mods, tools, and any other material we wish members to have locally on their local hard drives. This should be a management experience with one click downloads and updates at the byte level (only download changes rather than all).
+
+**Forum:** This could be deployed later and may be optional. This would provide an internal portal for members to open topics or threads, share media, etc. in lieu of using Discord.
+
+Once a recruit has been accepted to the JTF (app in, acceptance of code, and a successful interview), their record would convert to a member of the JTF (as a recruit), and they would be given access to the internal portion of the portal.
+
+This initial experience would include the following sections - 
+* User
+* Training
+* JTF Boards
+* Downloads
+* Forum (Optional)
+
+Each area may have rights or roles assigned to restrict functionality. As seen in the graphic above, and in other sections below, users would automatically be granted privileges to see base functions and their profile information. In the graphic, that role is noted as (R0)
 
 ### User Area Structure:
 
