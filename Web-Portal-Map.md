@@ -39,7 +39,7 @@ The inside portal experience would follow the framework outlined in the map abov
 
 **Downloads:** Area to receive updates on liveries, mods, tools, and any other material we wish members to have locally on their local hard drives. This should be a management experience with one click downloads and updates at the byte level (only download changes rather than all).
 
-**Forum:** This could be deployed later and may be optional. This would provide an internal portal for members to open topics or threads, share media, etc. in lieu of using Discord.
+**Forum:** This could be deployed later and may be optional. This would provide an internal portal for members to open topics or threads, share media, etc. in lieu of using Discord. Also could be synchronized with Discord to integrate portal and Discord. Needs investigation and some thought on how this could be implemented sometime in the future.
 
 Once a recruit has been accepted to the JTF (app in, acceptance of code, and a successful interview), their record would convert to a member of the JTF (as a recruit), and they would be given access to the internal portion of the portal.
 
