@@ -17,7 +17,9 @@ The main structure of the portal should have a public facing brochure website, a
 
 **Recruit Login:** Area for recruits who have not started with us to review their application, get info on the status of their approval, and schedule the initial interview. Recruits can provide initial profile information and be provided the agreements (code of conduct, commitment, equipment and DCS module acceptance, etc.). This page would also include a request interview link or area that would allow for the initial interview. Completion here would link a recruiter to a recruit prior to acceptance to move the process forward.
 
+**Squadron overview:** Structure overview of the JTF along with info on aircraft, liveries, squadron types, values of each squad, possible member roster, etc.
 
+**GCI:** Real time view of one of our servers to show folks flying and our training / operational capability. This could be linked to one or several servers. To be discussed.
 
 ### Member Login Structure:
 
