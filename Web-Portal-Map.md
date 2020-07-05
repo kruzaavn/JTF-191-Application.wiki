@@ -25,11 +25,11 @@ The main structure of the portal should have a public facing brochure website, a
 
 ![](https://github.com/kruzaavn/JTF-191-Application/blob/master/Docs/191%20Portal%20Maps/191%20Login%20Main.jpeg?raw=true)
 
-The inside portal experience would follow the framework outlined in the map above. Each of these sections will be detailed further down.
+The inside portal experience would follow the framework outlined in the map above. Each of these sections will be summarized here. Details will be provided further down.
 
 **User:** This is the area where users have access to the profile and records. This area would be restricted to each user only.
 
-**Cruise:** Area that would be setup to manage and review cruise / mission info.
+**Cruise:** This is the area that would be used to review cruise / mission info for members.
 
 **Training:** Area for recruits to start their training journey, and would also include IP areas for training management.
 
