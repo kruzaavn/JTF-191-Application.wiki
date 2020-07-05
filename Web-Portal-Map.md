@@ -9,7 +9,7 @@ The main structure of the portal should have a public facing brochure website, a
 
 **Recruit Signup Form:** This element would be a sub page to the main website where potential recruits put in an application with the JTF. This sets up a record that can then be used to kick off the recruit process and also unlocks the ability for the recruit to login and get info - See Recruit login section below.
 
-**JTF in Action:** This would be the brochure aspect of the site which may include recent cruise information (briefs, Status of forces, etc) along with possible photos, mission results, tacviews, etc. We could also offer a sample training module to entice new recruits to join.
+**JTF in Action (Home):** This would be the landing page and brochure aspect of the site which may include recent cruise information (briefs, Status of forces, etc) along with possible photos, mission results, tacviews, etc. We could also offer a sample training module to entice new recruits to join.
 
 **About us:** Page with who we are, history, and our values. This should cover the why we are here and why we have chosen to organize ourselves the way we have...
 
